@@ -35,10 +35,3 @@ portfolio-pessoal/
 ├── img/         # Imagens do site
 └── icon/        # Ícones do site
 ```
-
-## Autor
-
-Wendell Junio Costa Albuquerque — estudante de Ciência da Computação, em busca de estágio em desenvolvimento front-end/web.
-
-- GitHub: https://github.com/Wendelljca
-- LinkedIn: https://www.linkedin.com/in/wendell-junio-704825365/
