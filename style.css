@@ -1,0 +1,125 @@
+/* COLOR
+#EC4940 #EC8040
+#68D2E0 #D942F1
+  */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-image: url(./img/Background_111.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center; 
+    background-attachment: fixed; 
+    min-height: 100vh; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1000px; 
+    width: 100%; 
+    background-color: rgb(255, 255, 255);
+    border-radius: 6px;
+    padding: 40px; 
+}
+
+.icon_log img{
+  width: 25px;
+  height: 25px;
+}
+.icon_log2 img{
+  width: 55px;
+  height: 55px;
+}
+.label {
+  position: relative;
+  left: 30px;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+.bold {
+  font-weight: 550 !important;
+}
+.gradient {
+    background: linear-gradient(135deg, #EC4940 0%, #EC8040 100%);
+    background-size: 200% 200%;
+    color: white;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.gradient:hover {
+    background-position: right center;
+    animation: gradient 2s ease infinite;
+}
+.margem_grande {
+  margin-bottom: 130px;
+}
+input:focus {
+  transition: 0.3s ease-in-out;
+  border-color: #EC4940 !important;
+}
+p a {
+  transition: 0.3s ease-in-out;
+  color: #000000;
+}
+p a:hover {
+  color: #EC4940 !important;
+}
+.anm img {
+  transition: 0.4s ease-in-out;
+}
+.anm img:hover {
+  transform: scale(1.1);
+}
+@media (max-width:8000px) {
+  .container {
+    margin: 100px 0 40px 0;
+  }
+}
+
+@media (max-width: 992px) {
+  .position-absolute.top-50.start-50.translate-middle {
+    position: static !important;
+    transform: none !important;
+    top: auto !important;
+    left: auto !important;
+}
+.container {
+  margin: 30px 0 30px 0;
+}
+
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+        margin: 30px 0px 30px 0px;
+    }
+    .position-absolute.top-50.start-50.translate-middle {
+        position: static !important;
+        transform: none !important;
+        top: auto !important;
+        left: auto !important;
+    }
+    body {
+        background-size: cover;
+        background-position: center center;
+    }
+    .icon_log2 img {
+        width: 45px;
+        height: 45px;
+    }
+}
+@media (max-width: 576px) {
+    .container {
+        width: 92%;
+        padding: 15px;
+        margin: 15px 0px 15px 15px;
+    }
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- PADRAO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PreProva</title>
+    <!-- CSS BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- CSS MEU -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="position-absolute top-50 start-50 translate-middle">
+        <div class="container">
+            <form method="get" action="site.html">
+                <h1 class="text-center fw-semibold p-5">Logar</h1>
+
+                <!-- 1 primeiro input  -->
+                <label for="usuario" class="form-label ms-md-5 label bold">Nome de usuário</label>
+                <div class="input-group">
+                    <span
+                        class="input-group-text icon_log bg-transparent border-top-0 border-start-0 border-end-0 border border-3 ms-md-5 mb-3">
+                        <img class="ms-3" src="icon/User.svg" alt="ícone usuário">
+                    </span>
+                    <input type="text" id="usuario" name="usuario"
+                        class="form-control border-top-0 border-start-0 border-end-0 border border-3 shadow-none p-3 me-md-5 fs-5 mb-3"
+                        placeholder="Digite seu nome de usuário" pattern="[A-Za-z0-9]{4,}"
+                        title="Use apenas letras e números, no mínimo 4 caracteres" required>
+                </div>
+                <!-- 2 primeiro input  -->
+                <label for="senha" class="form-label ms-md-5 label bold">Senha</label>
+                <div class="input-group">
+                    <span
+                        class="input-group-text icon_log bg-transparent border-top-0 border-start-0 border-end-0 border border-3 ms-md-5 mb-3">
+                        <img class="ms-3" src="icon/Lock.svg" alt="ícone usuário">
+                    </span>
+                    <input type="password" id="senha" name="senha"
+                        class="form-control border-top-0 border-start-0 border-end-0 border border-3 shadow-none p-3 me-md-5 fs-5 mb-3"
+                        placeholder="Digite sua senha" pattern="[A-Za-z0-9]{7,}"
+                        title="Use apenas letras e números, no mínimo 4 caracteres" required>
+                </div>
+                <!-- Esqueceu a senha?  -->
+                <p class="text-end me-md-5 mb-5"><a href="#"
+                        class=" link-underline-opacity-25 link-underline-opacity-100-hover text-decoration-none">Esqueceu
+                        a senha?</a></p>
+                <!-- Butao  -->
+                <div class="d-grid gap-2 ms-md-5 me-md-5">
+                    <input class="btn btn-primary mb-5 rounded-pill fw-semibold gradient fs-5" type="submit"
+                        value="Entrar">
+                </div>
+                <!-- Ou opcoes de login  -->
+                <div class="d-flex justify-content-center">
+                    <p class="text-center text-secondary mb-4">Ou cadastre-se usando</p>
+                </div>
+                <div class="anm icon_log2 d-flex justify-content-center gap-3 margem_grande">
+                    <a href="#"><img src="icon/Facebook111.svg" alt="Facebook"></a>
+                    <a href="#"><img src="icon/Twitter111.svg" alt="twitter"></a>
+                    <a href="#"><img src="icon/Google111.svg" alt="Google"></a>
+                </div>
+                <!-- Opcao de cadastro  -->
+                <div class="d-flex justify-content-center">
+                    <p class="text-center text-secondary mb-4">Ou cadastre-se usando</p>
+                </div>
+                <p class="text-center"><a href="#"
+                        class=" link-underline-opacity-25 link-underline-opacity-100-hover text-decoration-none">Cadastrar-se</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- SCRIPT BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
