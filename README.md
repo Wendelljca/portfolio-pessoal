@@ -4,7 +4,7 @@ Site pessoal de apresentação, em HTML, CSS, Bootstrap 5 e JavaScript. Projeto 
 
 ## Sobre
 
-A ideia é um site pessoal que apresenta quem sou, o que estudo, o que sei fazer e os meus trabalhos, tudo em um só lugar. Ele começa com uma página de login e leva à página principal, organizada por seções, para que um recrutador ou cliente encontre rápido a informação que procura.
+A ideia é um site pessoal que apresenta o autor, o que ele estuda, o que sabe fazer e os trabalhos dele, tudo em um só lugar. Ele começa com uma página de login e leva à página principal, organizada por seções, para que um recrutador ou cliente encontre rápido a informação que procura.
 
 ## Tecnologias
 
